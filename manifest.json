@@ -1,0 +1,27 @@
+{
+  "name": "オンドクリレー｜音読リレー",
+  "short_name": "オンドクリレー",
+  "description": "段落（または文）の数と名簿から、音読の担当をくじで決めます。最近読んだ人は当たりにくくして全員に回るように。読む人と次の人を大きく映し、交代の合図（チャイム）を出せます。本文を貼れば段落に分けて表示も。",
+  "id": "/ondoku-relay/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#65a30d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
